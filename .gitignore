@@ -15,7 +15,7 @@ env/
 .env
 .env.*
 !.env.example
-config.local.j
+config.local.jss
 
 # OS / editor files
 .DS_Store
